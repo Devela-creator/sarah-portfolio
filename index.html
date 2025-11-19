@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>DEVELA — Frontend Developer</title>
 
-  <!-- Fonts -->
+ 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
 
   <style>
-    /* ====== Variables & Reset ====== */
+ 
     :root{
-      --deep:#2b0b3a;        /* very deep purple */
-      --mid:#6b2dc7;         /* mid purple */
-      --accent:#9d6ff3;      /* lighter purple */
-      --lav:#e6d9ff;         /* lavender */
+      --deep:#2b0b3a;       
+      --mid:#6b2dc7;        
+      --accent:#9d6ff3;     
+      --lav:#e6d9ff;        
       --muted:#cfc3e9;
       --glass: rgba(255,255,255,0.06);
       --glass-2: rgba(255,255,255,0.10);
@@ -34,7 +34,7 @@
     a{color:inherit;text-decoration:none}
     img{max-width:100%;display:block}
 
-    /* ====== Header / Nav ====== */
+   
     header{
       position:fixed;
       top:0;left:0;right:0;
@@ -69,10 +69,10 @@
     nav.primary a{padding:8px 12px;border-radius:8px;transition:all .2s}
     nav.primary a:hover{background:var(--glass-2); color:var(--lav); transform:translateY(-2px)}
 
-    /* Mobile nav button */
+  
     .nav-toggle{display:none;background:none;border:1px solid rgba(255,255,255,0.06);padding:8px;border-radius:8px}
 
-    /* ====== Hero ====== */
+  
     .hero{
       min-height:100vh;
       display:grid;
@@ -84,7 +84,7 @@
       overflow:hidden;
     }
 
-    /* animated background shapes */
+  
     .bg-shapes{
       position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0.22;
       background:
@@ -127,7 +127,7 @@
     .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:10px 14px;border-radius:10px;color:var(--lav);cursor:pointer}
     .btn-primary:hover{transform:translateY(-4px)}
 
-    /* hero code card */
+  
     .hero-card{
       z-index:1;
       background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
@@ -138,24 +138,24 @@
     .code-title{font-family:'Playfair Display', serif;color:var(--lav);font-weight:600;margin-bottom:8px}
     .code-snippet{font-family:monospace;background:rgba(0,0,0,0.12);padding:12px;border-radius:8px;color:#f4efff;overflow:auto;font-size:0.92rem}
 
-    /* ====== Sections ====== */
+ 
     main{z-index:2}
     section{padding:90px 6%;position:relative}
     .section-title{display:flex;flex-direction:column;align-items:center;margin-bottom:28px}
     .section-title h2{font-family:'Playfair Display', serif;color:var(--lav);font-size:1.8rem;margin-bottom:8px}
     .section-title p{color:var(--muted);font-size:0.95rem}
 
-    /* About */
+ 
     .about-grid{display:grid;grid-template-columns:1fr 360px;gap:30px;align-items:center}
     .about-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:12px;border:1px solid rgba(255,255,255,0.04)}
     .about-photo{width:100%;border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,0.04)}
 
-    /* Skills */
+   
     .skills{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
     .skill-pill{background:var(--glass);padding:10px 14px;border-radius:999px;color:var(--lav);font-weight:600;border:1px solid rgba(255,255,255,0.04);transition:transform .18s}
     .skill-pill:hover{transform:translateY(-6px);background:linear-gradient(90deg,var(--accent),var(--mid));color:var(--deep)}
 
-    /* Projects */
+   
     .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
     .project{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);transition:transform .25s, box-shadow .25s;cursor:pointer}
     .project:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(11,0,30,0.45)}
@@ -163,7 +163,7 @@
     .project h4{font-family:'Playfair Display', serif;color:var(--lav);font-size:1.05rem;margin-bottom:6px}
     .project p{color:var(--muted);font-size:.95rem}
 
-    /* Project modal */
+   
     .modal{
       position:fixed;inset:0;background:rgba(6,2,18,0.7);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .22s;
       z-index:2000;
@@ -173,16 +173,16 @@
     .modal-grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
     .modal img{border-radius:8px}
 
-    /* Contact */
+ 
     .contact-form{max-width:720px;margin:0 auto}
     .field{display:flex;gap:12px;margin-bottom:12px}
     .field input,.field textarea{flex:1;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#fff}
     .submit{display:flex;justify-content:center}
 
-    /* Footer */
+
     footer{padding:36px 6%;text-align:center;color:rgba(255,255,255,0.7);border-top:1px solid rgba(255,255,255,0.03)}
 
-    /* Responsive */
+   
     @media (max-width:920px){
       .hero{grid-template-columns:1fr; padding:120px 6% 60px}
       .about-grid{grid-template-columns:1fr}
@@ -212,7 +212,7 @@
 
   <div class="bg-shapes" aria-hidden="true"></div>
 
-  <!-- ======= HERO ======= -->
+
   <section class="hero" id="top" aria-labelledby="hero-heading">
     <div class="intro">
       <span class="eyebrow">Frontend Developer</span>
@@ -234,7 +234,7 @@
   </section>
 
   <main>
-    <!-- ===== ABOUT ===== -->
+
     <section id="about" aria-labelledby="about-title">
       <div class="section-title">
         <h2 id="about-title">About</h2>
@@ -273,7 +273,7 @@
       </div>
     </section>
 
-    <!-- ===== SKILLS ===== -->
+   
     <section id="skills" aria-labelledby="skills-title">
       <div class="section-title">
         <h2 id="skills-title">Skills</h2>
@@ -292,7 +292,7 @@
       </div>
     </section>
 
-    <!-- ===== PROJECTS ===== -->
+   
     <section id="projects" aria-labelledby="projects-title">
       <div class="section-title">
         <h2 id="projects-title">Selected Projects</h2>
@@ -300,28 +300,28 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Project 1 -->
+     
         <article class="project" tabindex="0" data-title="Azure Fashion Store" data-desc="Responsive e-commerce landing with cart interactions and animations." data-img="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80">
           <div class="thumb"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80" alt=""></div>
           <h4>Azure Fashion Store</h4>
           <p>Landing & cart UI built with vanilla JS and CSS transitions.</p>
         </article>
 
-        <!-- Project 2 -->
+  
         <article class="project" tabindex="0" data-title="Portfolio Template" data-desc="A minimal portfolio with smooth scroll and animated hero." data-img="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80">
           <div class="thumb"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80" alt=""></div>
           <h4>Portfolio Template</h4>
           <p>Reusable components and lightweight CSS for fast load times.</p>
         </article>
 
-        <!-- Project 3 -->
+     
         <article class="project" tabindex="0" data-title="React Todo App" data-desc="Todo app using React hooks, localStorage, and unit tests." data-img="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80">
           <div class="thumb"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt=""></div>
           <h4>React Todo App</h4>
           <p>Small productivity app demonstrating state and persistence.</p>
         </article>
 
-        <!-- Project 4 -->
+       
         <article class="project" tabindex="0" data-title="Interactive UI Kit" data-desc="Collection of accessible components: modals, tabs, menus." data-img="https://images.unsplash.com/photo-1581093458401-1b9b1f0d4f7e?auto=format&fit=crop&w=900&q=80">
           <div class="thumb"><img src="https://images.unsplash.com/photo-1581093458401-1b9b1f0d4f7e?auto=format&fit=crop&w=900&q=80" alt=""></div>
           <h4>Interactive UI Kit</h4>
@@ -330,7 +330,6 @@
       </div>
     </section>
 
-    <!-- ===== CONTACT ===== -->
     <section id="contact" aria-labelledby="contact-title" class="contact-section">
       <div class="section-title">
         <h2 id="contact-title">Contact</h2>
@@ -373,7 +372,7 @@
     <p>© 2025 DEVELA • Frontend Developer — <span style="color:var(--lav)">built with care & a love for pixels</span></p>
   </footer>
 
-  <!-- ===== Project Modal ===== -->
+
   <div id="projectModal" class="modal" role="dialog" aria-hidden="true" aria-labelledby="modalTitle">
     <div class="modal-card" role="document">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
@@ -396,7 +395,7 @@
   </div>
 
   <script>
-    // ===== Smooth scroll for header links =====
+   
     document.querySelectorAll('nav.primary a').forEach(a=>{
       a.addEventListener('click', e=>{
         e.preventDefault();
@@ -405,7 +404,7 @@
       });
     });
 
-    // CTA buttons
+
     document.getElementById('viewProjects').addEventListener('click', ()=> {
       document.getElementById('projects').scrollIntoView({behavior:'smooth'});
     });
@@ -413,12 +412,12 @@
       document.getElementById('contact').scrollIntoView({behavior:'smooth'});
     });
     document.getElementById('downloadResume').addEventListener('click', ()=> {
-      // Replace the '#' with your resume link before publishing
+    
       window.open('#', '_blank');
       alert('Resume download link not set. Replace "#" in the code with your resume URL.');
     });
 
-    // ===== Project modal interactions =====
+   
     const projects = document.querySelectorAll('.project');
     const modal = document.getElementById('projectModal');
     const modalTitle = document.getElementById('modalTitle');
@@ -440,8 +439,8 @@
       modalTitle.textContent = title;
       modalDesc.textContent = desc;
       modalImg.src = img;
-      viewLive.href = '#'; // set to live demo url
-      viewCode.href = '#'; // set to repo url
+      viewLive.href = '#';
+      viewCode.href = '#'; 
       modal.classList.add('show');
       modal.setAttribute('aria-hidden','false');
       document.body.style.overflow = 'hidden';
@@ -454,7 +453,7 @@
       document.body.style.overflow = '';
     }
 
-    // ===== Contact form (demo) =====
+ 
     document.getElementById('contactForm').addEventListener('submit', function(e){
       e.preventDefault();
       const name = document.getElementById('cname').value.trim();
@@ -466,12 +465,12 @@
         return;
       }
 
-      // In production: send to backend / email service
+    
       alert('Thanks, ' + name + '! Message received — I will reply to ' + email + '. (This demo does not send emails.)');
       this.reset();
     });
 
-    // ===== Small reveal animations on scroll =====
+  
     const revealEls = document.querySelectorAll('.project, .skill-pill, .about-card, .hero-card');
     const revealObserver = new IntersectionObserver((entries)=>{
       entries.forEach(entry=>{
@@ -490,12 +489,12 @@
       revealObserver.observe(el);
     });
 
-    // ===== Accessibility: keyboard focus for projects =====
+   
     document.addEventListener('keydown', (e) => {
       if(e.key === 'Escape') closeModal();
     });
 
-    // ===== Mobile Nav Toggle (simple) =====
+
     const navToggle = document.querySelector('.nav-toggle');
     navToggle.addEventListener('click', () => {
       const expanded = navToggle.getAttribute('aria-expanded') === 'true';
@@ -509,7 +508,7 @@
       setTimeout(()=> menu.remove(), 6000);
     });
 
-    // ===== Small nicety: reduce motion respect =====
+  
     if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
       document.querySelectorAll('*').forEach(n => n.style.transition = 'none');
     }
@@ -518,7 +517,7 @@
     document.querySelector('#cvModal').classList.add('flex');
   });
 
-  // Close modal
+
   document.querySelector('#closeCV').addEventListener('click', () => {
     document.querySelector('#cvModal').classList.add('hidden');
   });
@@ -730,4 +729,5 @@ Beyond coding, I’m constantly learning, exploring new technologies, and refini
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
 </body>
 </html>
+
 -->
